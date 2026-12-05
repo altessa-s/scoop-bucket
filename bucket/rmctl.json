@@ -1,16 +1,16 @@
 {
-    "version": "1.4.1",
+    "version": "1.4.2",
     "description": "Command-line client for the reMarkable cloud",
     "homepage": "https://github.com/altessa-s/rmctl",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/altessa-s/rmctl/releases/download/v1.4.1/rmctl_1.4.1_windows_amd64.zip",
-            "hash": "f48f1b36c858d54b10d24f95f44a7408cc82c4c80e5fbe4cbd535d67a8439812"
+            "url": "https://github.com/altessa-s/rmctl/releases/download/v1.4.2/rmctl_1.4.2_windows_amd64.zip",
+            "hash": "754f0727723a25a263d5126368c6385f22d522a98ab7e6e500ff69e50a361892"
         },
         "arm64": {
-            "url": "https://github.com/altessa-s/rmctl/releases/download/v1.4.1/rmctl_1.4.1_windows_arm64.zip",
-            "hash": "b543e6401a89b667cc02bc54a05a9185b3fbd0164789e4bf35b79e017ab90679"
+            "url": "https://github.com/altessa-s/rmctl/releases/download/v1.4.2/rmctl_1.4.2_windows_arm64.zip",
+            "hash": "e0a1775f13c25335f68a0f32cf0fc6c50df65f5e9862193b8e575af863dcedc0"
         }
     },
     "bin": "rmctl.exe",
