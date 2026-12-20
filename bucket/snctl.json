@@ -1,16 +1,16 @@
 {
-    "version": "1.0.3",
+    "version": "1.0.4",
     "description": "Command-line client for the Supernote cloud",
     "homepage": "https://github.com/altessa-s/snctl",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/altessa-s/snctl/releases/download/v1.0.3/snctl_1.0.3_windows_amd64.zip",
-            "hash": "85704cf58c62a5c9851f42e78c9bf15aab731cc1325a9600de6be2fb1d9f4a3d"
+            "url": "https://github.com/altessa-s/snctl/releases/download/v1.0.4/snctl_1.0.4_windows_amd64.zip",
+            "hash": "7a0768ab4080cac9e5094d058b65f6c85dd955ba55901cc8bb9e9c7f68375e02"
         },
         "arm64": {
-            "url": "https://github.com/altessa-s/snctl/releases/download/v1.0.3/snctl_1.0.3_windows_arm64.zip",
-            "hash": "30fcbd4f071724ccf60c8239bfdf2d7dfeb79513136b1167a1743405ebdf8de9"
+            "url": "https://github.com/altessa-s/snctl/releases/download/v1.0.4/snctl_1.0.4_windows_arm64.zip",
+            "hash": "d9a928a4cf04352fd63cbc1effada654b4023e7629a97a501fa6174a408589d4"
         }
     },
     "bin": "snctl.exe",
